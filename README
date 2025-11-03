@@ -1,0 +1,81 @@
+Real Estate Valuation – Price Category Classification
+
+Classifying real estate properties into Low / Medium / High price categories using machine learning and feature selection.
+
+📌 Project Overview
+
+This project takes real estate property data (location, house age, distance to MRT station, etc.) and predicts which price category the property belongs to:
+
+Low
+
+Medium
+
+High
+
+Instead of predicting exact prices (regression), the problem is reframed as a classification task, helping users quickly understand price range buckets.
+
+🚀 Key Highlights
+
+✔ Multiple ML models trained and compared
+✔ Feature selection applied to improve model performance
+✔ KNN with selected features achieved best accuracy and F1-score
+
+🧠 Models Used
+Algorithm Evaluated
+Logistic Regression
+K-Nearest Neighbors (KNN)
+Decision Tree Classifier
+Naive Bayes
+Support Vector Machine (SVM)
+✅ Best Model Performance
+
+After testing multiple models, KNN (k = 10) with feature selection gave the best results.
+
+Model	Accuracy	F1-score
+KNN (k=10) — with feature selection	84.34%	0.85
+Decision Tree	81–83%	0.83
+Naive Bayes	Lower scores	<0.80
+
+📌 Feature selection improved KNN performance, proving that only the most relevant features are needed.
+
+🔍 Important Features Identified
+
+Feature selection revealed that these two features contribute most to predicting price category:
+
+Feature	Description
+X2 house age	Age of the building
+X3 distance to the nearest MRT station	Proximity to public transport
+
+In real estate, newer houses and better connectivity usually indicate higher valuation — the model confirms this.
+
+📊 Visualizations
+
+Included in the notebook:
+
+Model performance comparison plot (Accuracy, Precision, Recall, F1-score)
+
+Feature selection impact visualization
+
+These visuals clearly show KNN outperforming other models after selecting the right features.
+
+🧪 Tech Stack
+Category	Tools
+Programming	Python
+ML Libraries	scikit-learn, pandas, numpy
+Visualization	matplotlib, seaborn
+Platform	Google Colab
+▶️ How to Run
+
+Open the notebook:
+
+👉 Google Colab Link -- https://colab.research.google.com/drive/1sDXRLzrmTnRThyjQEG2LcRcaBvyrXiCC#scrollTo=QTpgiY1LOG62
+
+Upload the dataset to the runtime (if needed)
+
+Run all cells sequentially to reproduce results
+
+📌 Conclusion
+
+KNN (k=10) with feature selection is the optimal model, achieving 84.34% accuracy and an F1-score of 0.85, striking the best balance between precision and recall.
+
+Feature selection played a key role in improving accuracy and simplifying the model.
